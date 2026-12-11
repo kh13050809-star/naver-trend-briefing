@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-10T19:22:17.999657+09:00",
-  "last_success_at": "2026-12-10T19:22:17.999657+09:00",
+  "attempted_at": "2026-12-11T14:50:41.073556+09:00",
+  "last_success_at": "2026-12-11T14:50:41.073556+09:00",
   "status": "ok",
-  "data_through": "2026-12-09"
+  "data_through": "2026-12-10"
 }

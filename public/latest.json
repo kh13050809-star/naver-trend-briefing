@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "collected_at": "2026-12-10T19:22:17.999657+09:00",
+  "collected_at": "2026-12-11T14:50:41.073556+09:00",
   "source": "NAVER API HUB Search Trend",
   "source_docs": "https://api.ncloud-docs.com/docs/naver-api-hub-search-trend",
   "timezone": "Asia/Seoul",
   "collection_interval_hours": 2,
   "data_granularity": "day",
-  "data_through": "2026-12-09",
+  "data_through": "2026-12-10",
   "interpretation": "지정한 주제어 묶음의 일별 상대 검색 관심도. 실시간 인기검색어 순위나 절대 검색량이 아닙니다. 서로 다른 요청 기간의 ratio를 직접 비교하지 마세요.",
   "request": {
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-09",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-10",
     "timeUnit": "date",
     "keywordGroups": [
       {
@@ -67,12 +67,12 @@
       ],
       "data": [
         {
-          "period": "2026-12-08",
-          "ratio": 100
+          "period": "2026-12-09",
+          "ratio": 96.52233
         },
         {
-          "period": "2026-12-09",
-          "ratio": 89.17234
+          "period": "2026-12-10",
+          "ratio": 100
         }
       ]
     },
@@ -85,12 +85,12 @@
       ],
       "data": [
         {
-          "period": "2026-12-08",
-          "ratio": 7.37529
+          "period": "2026-12-09",
+          "ratio": 7.36478
         },
         {
-          "period": "2026-12-09",
-          "ratio": 6.80397
+          "period": "2026-12-10",
+          "ratio": 8.47403
         }
       ]
     },
@@ -103,12 +103,12 @@
       ],
       "data": [
         {
-          "period": "2026-12-08",
-          "ratio": 42.88653
+          "period": "2026-12-09",
+          "ratio": 43.34841
         },
         {
-          "period": "2026-12-09",
-          "ratio": 40.04751
+          "period": "2026-12-10",
+          "ratio": 44.04209
         }
       ]
     },
@@ -122,12 +122,12 @@
       ],
       "data": [
         {
-          "period": "2026-12-08",
-          "ratio": 13.65836
+          "period": "2026-12-09",
+          "ratio": 11.59446
         },
         {
-          "period": "2026-12-09",
-          "ratio": 10.71156
+          "period": "2026-12-10",
+          "ratio": 9.96644
         }
       ]
     },
@@ -140,12 +140,12 @@
       ],
       "data": [
         {
-          "period": "2026-12-08",
-          "ratio": 0.27791
+          "period": "2026-12-09",
+          "ratio": 0.27549
         },
         {
-          "period": "2026-12-09",
-          "ratio": 0.25452
+          "period": "2026-12-10",
+          "ratio": 0.29296
         }
       ]
     }
