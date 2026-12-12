@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "status": "source_lag",
-  "collected_at": "2026-12-12T08:24:12.191004+09:00",
+  "status": "ok",
+  "collected_at": "2026-12-12T23:44:57.045957+09:00",
   "source": "NAVER API HUB Search Trend",
   "source_docs": "https://api.ncloud-docs.com/docs/naver-api-hub-search-trend",
   "timezone": "Asia/Seoul",
   "collection_interval_hours": 2,
   "data_granularity": "day",
-  "data_through": "2026-12-10",
+  "data_through": "2026-12-11",
   "interpretation": "지정한 주제어 묶음의 일별 상대 검색 관심도. 실시간 인기검색어 순위나 절대 검색량이 아닙니다. 서로 다른 요청 기간의 ratio를 직접 비교하지 마세요.",
   "request": {
     "startDate": "2026-12-10",
@@ -68,6 +68,10 @@
       "data": [
         {
           "period": "2026-12-10",
+          "ratio": 93.93503
+        },
+        {
+          "period": "2026-12-11",
           "ratio": 100
         }
       ]
@@ -82,7 +86,11 @@
       "data": [
         {
           "period": "2026-12-10",
-          "ratio": 8.47403
+          "ratio": 7.96008
+        },
+        {
+          "period": "2026-12-11",
+          "ratio": 8.53803
         }
       ]
     },
@@ -96,7 +104,11 @@
       "data": [
         {
           "period": "2026-12-10",
-          "ratio": 44.04209
+          "ratio": 41.37095
+        },
+        {
+          "period": "2026-12-11",
+          "ratio": 39.97619
         }
       ]
     },
@@ -111,7 +123,11 @@
       "data": [
         {
           "period": "2026-12-10",
-          "ratio": 9.96644
+          "ratio": 9.36198
+        },
+        {
+          "period": "2026-12-11",
+          "ratio": 8.11904
         }
       ]
     },
@@ -125,7 +141,11 @@
       "data": [
         {
           "period": "2026-12-10",
-          "ratio": 0.29296
+          "ratio": 0.27519
+        },
+        {
+          "period": "2026-12-11",
+          "ratio": 0.24345
         }
       ]
     }
