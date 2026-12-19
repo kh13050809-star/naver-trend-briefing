@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "status": "ok",
-  "collected_at": "2026-12-19T20:58:56.788180+09:00",
+  "status": "source_lag",
+  "collected_at": "2026-12-20T02:00:02.803623+09:00",
   "source": "NAVER API HUB Search Trend",
   "source_docs": "https://api.ncloud-docs.com/docs/naver-api-hub-search-trend",
   "timezone": "Asia/Seoul",
@@ -10,8 +10,8 @@
   "data_through": "2026-12-18",
   "interpretation": "지정한 주제어 묶음의 일별 상대 검색 관심도. 실시간 인기검색어 순위나 절대 검색량이 아닙니다. 서로 다른 요청 기간의 ratio를 직접 비교하지 마세요.",
   "request": {
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-18",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-19",
     "timeUnit": "date",
     "keywordGroups": [
       {
@@ -67,10 +67,6 @@
       ],
       "data": [
         {
-          "period": "2026-12-17",
-          "ratio": 99.1641
-        },
-        {
           "period": "2026-12-18",
           "ratio": 100
         }
@@ -85,10 +81,6 @@
       ],
       "data": [
         {
-          "period": "2026-12-17",
-          "ratio": 6.61638
-        },
-        {
           "period": "2026-12-18",
           "ratio": 7.1408
         }
@@ -102,10 +94,6 @@
         "물가"
       ],
       "data": [
-        {
-          "period": "2026-12-17",
-          "ratio": 49.72163
-        },
         {
           "period": "2026-12-18",
           "ratio": 44.53169
@@ -122,10 +110,6 @@
       ],
       "data": [
         {
-          "period": "2026-12-17",
-          "ratio": 7.66656
-        },
-        {
           "period": "2026-12-18",
           "ratio": 6.15631
         }
@@ -139,10 +123,6 @@
         "정기예금"
       ],
       "data": [
-        {
-          "period": "2026-12-17",
-          "ratio": 0.2905
-        },
         {
           "period": "2026-12-18",
           "ratio": 0.24284
